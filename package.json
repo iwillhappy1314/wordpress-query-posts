@@ -23,10 +23,10 @@
     "babel-register": "^6.18.0",
     "chai": "^4.1.2",
     "deep-freeze": "0.0.1",
-    "eslint": "^4.11.0",
+    "eslint": "^10.8.1",
     "eslint-config-wpcalypso": "^1.2.0",
     "eslint-plugin-wpcalypso": "^4.0.1",
-    "mocha": "^4.0.1",
+    "mocha": "^11.8.0",
     "sinon": "^4.1.2"
   },
   "dependencies": {
